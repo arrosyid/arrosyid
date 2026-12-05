@@ -2,9 +2,6 @@
 
 Welcome to my GitHub profile!
 
-I'm a passionate Web Programmer with a strong background in developing responsive and efficient websites and applications.  
-Currently, I'm focusing on enhancing my skills in back-end programming to deliver even more robust IT solutions.
-
 ## 🚀 About Me
 - 🛡️ Experienced in Application Security Engineer
 - 💻 Experienced in Web Development
