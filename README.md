@@ -6,8 +6,9 @@ I'm a passionate Web Programmer with a strong background in developing responsiv
 Currently, I'm focusing on enhancing my skills in back-end programming to deliver even more robust IT solutions.
 
 ## 🚀 About Me
-- 💻 Experienced in PHP, Laravel, CodeIgniter, and MySQL
-- 🌱 Currently explore Node.js and Express.js to expand my back-end development expertise
+- 🛡️ Experienced in Application Security Engineer
+- 💻 Experienced in Web Development
+- ⚙️ Currently explore security operation to expand my Cyber Security Expertise 
 - 🤝 Strong in communication, collaboration, and delivering clean, maintainable code
 - ⚡ Always eager to learn new technologies and best practices in web development
 
@@ -17,13 +18,12 @@ Currently, I'm focusing on enhancing my skills in back-end programming to delive
 - **Database:** MySQL
 - **Tools:** Git, Postman
 
-## 📈 GitHub Stats
 <!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=arrosyid&show_icons=true&theme=default" alt="Arrosyid's GitHub stats" />
 </p> -->
-<p align="left">
+<!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=arrosyid&layout=compact&theme=default" alt="Top Languages" />
-</p>
+</p> -->
 
 ## 📫 How to Reach Me
 - LinkedIn: [iqbal-ocid](https://linkedin.com/in/iqbal-ocid)
